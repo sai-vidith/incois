@@ -1,0 +1,14 @@
+pymupdf==1.24.9
+spacy==3.7.5
+pandas==2.2.2
+openpyxl==3.1.5
+tqdm==4.66.5
+streamlit
+requests
+python-dotenv
+langchain
+langchain-community
+chromadb
+flask==3.0.3
+google-genai
+pydantic

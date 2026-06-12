@@ -1,0 +1,43 @@
+# Environment and secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Caches (JSON state files)
+*.json
+!.env.example
+
+# Hidden cache directories
+.nlp_cache/
+.ocr_cache/
+.chroma_cache/
+.scraper_state.json
+
+# Data and output
+report_pdfs/
+dictionaries/
+*.xlsx
+*.csv
+
+# Logs and state
+*.log
+*.txt
+!requirements.txt
+!README.md
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
