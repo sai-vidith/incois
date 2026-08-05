@@ -95,9 +95,3 @@ The full technical report is available at [docs/report.md](docs/report.md). It c
 ## Author
 
 **Sai Vidith**
-
----
-
-## License
-
-This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
